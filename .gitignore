@@ -1,5 +1,3 @@
-.env
-.env.*
 !.env.example
 *.pem
 *.key
@@ -26,3 +24,5 @@ override.tf.json
 # Server-specific configuration
 ansible/inventory.ini
 monitoring/alertmanager/alertmanager.yml
+config.bat
+node_modules
